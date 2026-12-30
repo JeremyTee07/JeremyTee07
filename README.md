@@ -1,62 +1,92 @@
-👋 Hi, I'm Jeremy Tee!
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&width=750&lines=Computer+Science+Student;Aspiring+Cybersecurity+Professional;Learning+C%2B%2B;Exploring+Computer+and+Network+Security)
+![JeremyTee07 — Computer Science and Cybersecurity](./assets/profile-banner.svg)
 
-Computer Science Student | Computer and Network Security at UTM
+<div align="center">
 
-![UTM](https://img.shields.io/badge/University-UTM-blue?style=for-the-badge)
-![Computer Science](https://img.shields.io/badge/Field-Computer%20Science-purple?style=for-the-badge)
-![Network Security](https://img.shields.io/badge/Focus-Network%20Security-green?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-JeremyTee07-181717?style=for-the-badge&logo=github)
+[![GitHub](https://img.shields.io/badge/GitHub-JeremyTee07-111827?style=for-the-badge&logo=github)](https://github.com/JeremyTee07)
+![UTM](https://img.shields.io/badge/UTM-Computer%20Science-0ea5e9?style=for-the-badge)
+![Specialisation](https://img.shields.io/badge/Specialisation-Computer%20%26%20Network%20Security-7c3aed?style=for-the-badge)
+![C++](https://img.shields.io/badge/C%2B%2B-Basic-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+### LEARN · BUILD · SECURE · GROW
+
+*Building my skills, one commit at a time.*
+
+</div>
+
 ---
-🚀 About Me
 
-Hello! I'm Jeremy Tee, a Computer Science degree student at Universiti Teknologi Malaysia (UTM), specialising in Computer and Network Security.
-I'm at the beginning of my journey in computer science and cybersecurity. I'm building my programming foundation, learning how computer systems work, and looking forward to applying what I learn in practical projects.
+## ◈ ABOUT ME
 
-🎓 Education: Bachelor’s degree in Computer Science, Universiti Teknologi Malaysia (UTM)
+Hi! I'm **Jeremy Tee**, a Computer Science degree student at **Universiti Teknologi Malaysia (UTM)**, specialising in **Computer and Network Security**.
 
-🔐 Specialisation: Computer and Network Security
+I'm at the beginning of my development journey: learning programming fundamentals, strengthening my problem-solving skills, and exploring the foundations of cybersecurity. This profile is where I'll document what I learn and share projects as I build them.
 
-💻 Programming: C++ (basic)
+| | |
+|:--|:--|
+| 🎓 **Education** | Computer Science degree student, UTM |
+| 🔐 **Specialisation** | Computer and Network Security |
+| 💻 **Current programming level** | C++ — basic |
+| 🌱 **Current focus** | Programming practice and core computer science concepts |
+| 🎯 **Long-term direction** | Cybersecurity and secure software development |
 
-🌱 Current focus: Strengthening programming fundamentals and problem-solving
+## ◈ CURRENT FOCUS
 
-🎯 Interests: Cybersecurity, network security, and software development
+| 01 · LEARN | 02 · PRACTISE | 03 · BUILD | 04 · IMPROVE |
+|:--:|:--:|:--:|:--:|
+| Strengthen C++ foundations | Solve programming problems | Create small projects | Document progress |
 
-🛠️ Technical Skills
-Programming
+## ◈ TECHNOLOGY & INTERESTS
+
+**Currently learning**
+
 ![C++](https://img.shields.io/badge/C%2B%2B-Basic-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-I'm currently learning C++ and developing my programming fundamentals. I'll add more languages and tools as I gain experience.
+**Areas I'm exploring**
 
-Areas of Interest
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Exploring-red?style=flat-square)
-![Network Security](https://img.shields.io/badge/Network%20Security-Exploring-blue?style=flat-square)
-![Software Development](https://img.shields.io/badge/Software%20Development-Learning-green?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Exploring-0891b2?style=flat-square)
+![Network Security](https://img.shields.io/badge/Network_Security-Exploring-6366f1?style=flat-square)
+![Secure Software](https://img.shields.io/badge/Secure_Software-Interested-7c3aed?style=flat-square)
+![Computer Systems](https://img.shields.io/badge/Computer_Systems-Interested-475569?style=flat-square)
 
-🔬 Areas I Want to Explore
+> These are learning interests, not claims of professional experience. I'll add more technologies as I gain hands-on practice.
 
-🔐 Cybersecurity: Security principles and ways to protect digital systems.
+## ◈ PROJECTS & EXPERIMENTS
 
-🌐 Network Security: Network communication, threats, and security mechanisms.
+I'm still building my foundations, so I don't want to list projects I haven't made. This section will grow as I publish my work.
 
-💻 Secure Software Development: Building software with security in mind.
+Some areas I'd like to work towards:
 
-🖥️ Computer Systems: Understanding the systems and technologies behind modern computing.
+- **C++ fundamentals** — small console programs and problem-solving exercises.
+- **Networking concepts** — learning exercises that explain basic networking ideas.
+- **Security learning notes** — summaries and safe, self-contained practice exercises.
 
-💡 Projects
-I'm still developing my skills and have not added any featured projects yet. As I complete coursework and personal experiments, I'll add selected projects here with a short description, technologies used, and links to their repositories.
+## ◈ GITHUB DASHBOARD
 
-📊 GitHub Statistics
+<div align="center">
 
-![GitHub streak](https://streak-stats.demolab.com?user=JeremyTee07&theme=tokyonight&hide_border=true)
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=JeremyTee07&show_icons=true&hide_border=true&bg_color=0d1117&title_color=67e8f9&text_color=cbd5e1&icon_color=a78bfa)](https://github.com/JeremyTee07)
 
-🤝 Learning and Collaboration
-I'm interested in learning from others, working on beginner-friendly programming projects, and gradually exploring cybersecurity and network security. I'm open to collaborating on suitable student and learning projects as I build my skills.
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JeremyTee07&layout=compact&hide_border=true&bg_color=0d1117&title_color=67e8f9&text_color=cbd5e1)](https://github.com/JeremyTee07)
 
-📫 Connect with Me
-![GitHub](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white)
----
+[![GitHub contribution streak](https://streak-stats.demolab.com?user=JeremyTee07&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=67E8F9&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8)](https://github.com/JeremyTee07)
 
-⭐ Thanks for visiting my profile!
-Keep learning, keep building, and keep improving.
+</div>
+
+## ◈ MILESTONES
+
+- 🎓 Pursuing a Computer Science degree at UTM.
+- 🔐 Studying the Computer and Network Security specialisation.
+- 💻 Building a foundation in C++.
+- 🌱 Growing through coursework, practice, and personal experiments.
+
+## ◈ FIND ME
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow%20my%20journey-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JeremyTee07)
+
+<div align="center">
+
+**Thanks for stopping by.**
+
+*Stay curious. Keep learning. Build with purpose.*
+
+</div>
