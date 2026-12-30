@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="t d">
+<title id="t">Learning roadmap</title><desc id="d">Four connected learning themes: programming foundations, computer systems, network fundamentals, and security mindset.</desc>
+<defs>
+ <linearGradient id="b" x2="1" y2="1"><stop stop-color="#081426"/><stop offset="1" stop-color="#171337"/></linearGradient>
+ <linearGradient id="n" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+ <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="230" rx="20" fill="url(#b)" stroke="#334b75"/>
+<text x="34" y="38" fill="#67e8f9" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="3">THE LEARNING ROADMAP</text>
+<path d="M145 111H1055" stroke="url(#n)" stroke-width="3" stroke-dasharray="7 8" filter="url(#g)"/>
+<g transform="translate(145 0)">
+ <circle cx="0" cy="111" r="25" fill="#0b2341" stroke="url(#n)" stroke-width="3" filter="url(#g)"/>
+ <text x="0" y="118" text-anchor="middle" fill="#e0f2fe" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700">01</text>
+ <text x="0" y="68" text-anchor="middle" fill="#a5f3fc" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="2">PROGRAMMING</text>
+ <text x="0" y="163" text-anchor="middle" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">C++ foundations</text>
+ <text x="0" y="187" text-anchor="middle" fill="#94a3b8" font-family="Arial,Helvetica,sans-serif" font-size="12">Learning direction</text>
+ </g><g transform="translate(448 0)">
+ <circle cx="0" cy="111" r="25" fill="#0b2341" stroke="url(#n)" stroke-width="3" filter="url(#g)"/>
+ <text x="0" y="118" text-anchor="middle" fill="#e0f2fe" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700">02</text>
+ <text x="0" y="68" text-anchor="middle" fill="#a5f3fc" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="2">SYSTEMS</text>
+ <text x="0" y="163" text-anchor="middle" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">How computers work</text>
+ <text x="0" y="187" text-anchor="middle" fill="#94a3b8" font-family="Arial,Helvetica,sans-serif" font-size="12">Learning direction</text>
+ </g><g transform="translate(751 0)">
+ <circle cx="0" cy="111" r="25" fill="#0b2341" stroke="url(#n)" stroke-width="3" filter="url(#g)"/>
+ <text x="0" y="118" text-anchor="middle" fill="#e0f2fe" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700">03</text>
+ <text x="0" y="68" text-anchor="middle" fill="#a5f3fc" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="2">NETWORKS</text>
+ <text x="0" y="163" text-anchor="middle" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">Communication basics</text>
+ <text x="0" y="187" text-anchor="middle" fill="#94a3b8" font-family="Arial,Helvetica,sans-serif" font-size="12">Learning direction</text>
+ </g><g transform="translate(1054 0)">
+ <circle cx="0" cy="111" r="25" fill="#0b2341" stroke="url(#n)" stroke-width="3" filter="url(#g)"/>
+ <text x="0" y="118" text-anchor="middle" fill="#e0f2fe" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700">04</text>
+ <text x="0" y="68" text-anchor="middle" fill="#a5f3fc" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="2">SECURITY</text>
+ <text x="0" y="163" text-anchor="middle" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">Think defensively</text>
+ <text x="0" y="187" text-anchor="middle" fill="#94a3b8" font-family="Arial,Helvetica,sans-serif" font-size="12">Learning direction</text>
+ </g>
+</svg>
