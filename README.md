@@ -92,8 +92,8 @@ Status   : Learning, one packet at a time
 <div align="center">
 
 <a href="https://github.com/JeremyTee07"><img src="https://img.shields.io/badge/GitHub-JeremyTee07-0d0d0f?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<img src="https://img.shields.io/badge/Email-your__email-c1121f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-<img src="https://img.shields.io/badge/LinkedIn-your__name-c1121f?style=for-the-badge" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/Email-teezheming@graduate.utm.my-c1121f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/LinkedIn-Jeremy Tee-c1121f?style=for-the-badge" alt="LinkedIn"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c1121f,100:0d0d0f&height=120&section=footer" width="100%" alt="Footer"/>
 
