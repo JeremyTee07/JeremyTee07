@@ -1,9 +1,9 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0f,100:c1121f&height=220&section=header&text=Jeremy%20Tee&fontSize=60&fontColor=ffffff&desc=Lurking%20in%20the%20network%20depths&descAlignY=62" width="100%" alt="Jeremy Tee header"/>
-
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0f,100:c1121f&height=220&section=header&text=Jeremy%20Tee&fontSize=60&fontColor=ffffff&desc=Lurking%20in%20the%20network%20depths&fontAlignY=35&descAlignY=62&descSize=18" width="100%" alt="Jeremy Tee header"/>
+ 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E63946&center=true&vCenter=true&width=600&lines=CS+student+%40+UTM;Computer+%26+Network+Security;Building+my+C%2B%2B+foundations;Low+energy+mode.+Still+committing." alt="Typing headline"/>
-
+ 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=JeremyTee07&color=c1121f&style=for-the-badge&label=SHARK+SIGHTINGS" alt="Profile views"/>
