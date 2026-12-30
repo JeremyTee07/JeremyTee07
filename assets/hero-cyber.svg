@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-labelledby="title desc">
+<title id="title">Jeremy Tee | Cybersecurity and Computer Science</title>
+<desc id="desc">A futuristic midnight-blue cybersecurity banner with neon circuit paths, a glowing shield, and the name JeremyTee07.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050b19"/><stop offset=".52" stop-color="#0b1832"/><stop offset="1" stop-color="#1b1039"/></linearGradient>
+ <radialGradient id="glowA"><stop stop-color="#06b6d4" stop-opacity=".30"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+ <radialGradient id="glowB"><stop stop-color="#8b5cf6" stop-opacity=".24"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+ <linearGradient id="neon" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c2445" stop-opacity=".95"/><stop offset="1" stop-color="#151435" stop-opacity=".88"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#93c5fd" stroke-opacity=".075"/></pattern>
+ <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1280" height="430" rx="28" fill="url(#bg)"/>
+<rect width="1280" height="430" rx="28" fill="url(#glowA)"/>
+<rect width="1280" height="430" rx="28" fill="url(#glowB)" transform="translate(650 0)"/>
+<rect width="1280" height="430" rx="28" fill="url(#grid)"/>
+<g fill="none" stroke-linecap="round">
+ <path d="M-40 100H155L210 155H320L375 100H510" stroke="#22d3ee" stroke-opacity=".5" stroke-width="2"/>
+ <path d="M-30 315H120L180 255H300L355 310H490" stroke="#818cf8" stroke-opacity=".45" stroke-width="2"/>
+ <path d="M820 -20V60L875 115H1015L1072 58H1320" stroke="#67e8f9" stroke-opacity=".35" stroke-width="2"/>
+ <path d="M800 450V365L865 300H1010L1070 360H1310" stroke="#c084fc" stroke-opacity=".4" stroke-width="2"/>
+ <path d="M0 215H62L100 177H145" stroke="#22d3ee" stroke-opacity=".22" stroke-width="1.5"/>
+ <path d="M1100 210H1170L1200 180H1300" stroke="#a78bfa" stroke-opacity=".25" stroke-width="1.5"/>
+</g>
+<g fill="#67e8f9" filter="url(#softGlow)">
+ <circle cx="155" cy="100" r="3"/><circle cx="320" cy="155" r="3"/><circle cx="375" cy="100" r="3"/>
+ <circle cx="120" cy="315" r="3"/><circle cx="300" cy="255" r="3"/><circle cx="355" cy="310" r="3"/>
+ <circle cx="875" cy="115" r="3"/><circle cx="1015" cy="115" r="3"/><circle cx="1072" cy="58" r="3"/>
+</g>
+<g opacity=".7" fill="#dbeafe">
+ <circle cx="73" cy="55" r="1.8"/><circle cx="435" cy="48" r="1.4"/><circle cx="560" cy="365" r="1.6"/><circle cx="750" cy="70" r="1.6"/><circle cx="1185" cy="95" r="1.7"/><circle cx="1140" cy="345" r="1.4"/><circle cx="685" cy="390" r="1.6"/>
+</g>
+<g transform="translate(78 82)">
+ <rect x="0" y="0" width="5" height="235" rx="2.5" fill="url(#neon)" filter="url(#softGlow)"/>
+ <text x="30" y="22" fill="#67e8f9" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="5">COMPUTER SCIENCE  /  SECURITY TRACK</text>
+ <text x="26" y="104" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="800" letter-spacing="-2">JEREMY TEE</text>
+ <text x="31" y="146" fill="#cbd5e1" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="1">aka <tspan fill="#67e8f9" font-weight="700">JeremyTee07</tspan></text>
+ <text x="31" y="190" fill="#e0e7ff" font-family="Arial,Helvetica,sans-serif" font-size="20">Computer Science Student @ UTM</text>
+ <text x="31" y="220" fill="#a5b4fc" font-family="Arial,Helvetica,sans-serif" font-size="18">Computer &amp; Network Security</text>
+ <g transform="translate(28 250)">
+  <rect width="420" height="42" rx="21" fill="#071a33" stroke="url(#neon)" stroke-opacity=".9"/>
+  <circle cx="22" cy="21" r="5" fill="#22d3ee" filter="url(#softGlow)"/>
+  <text x="42" y="27" fill="#e0f2fe" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="3">LEARN  /  BUILD  /  SECURE  /  GROW</text>
+ </g>
+</g>
+<g transform="translate(930 65)">
+ <circle cx="135" cy="145" r="119" fill="#020817" opacity=".35" filter="url(#shadow)"/>
+ <circle cx="135" cy="145" r="108" fill="url(#panel)" stroke="url(#neon)" stroke-opacity=".72" stroke-width="2"/>
+ <circle cx="135" cy="145" r="91" fill="none" stroke="#67e8f9" stroke-opacity=".23" stroke-dasharray="4 8" stroke-width="2"/>
+ <path d="M135 48L208 76V136C208 191 177 222 135 244C93 222 62 191 62 136V76Z" fill="#0a2444" stroke="#67e8f9" stroke-width="3" filter="url(#softGlow)"/>
+ <path d="M107 130V112C107 96 119 84 135 84S163 96 163 112V130" fill="none" stroke="#bae6fd" stroke-width="8" stroke-linecap="round"/>
+ <rect x="94" y="126" width="82" height="68" rx="13" fill="#08162e" stroke="#a5f3fc" stroke-width="3"/>
+ <circle cx="135" cy="155" r="8" fill="#22d3ee" filter="url(#softGlow)"/>
+ <path d="M135 164V177" stroke="#22d3ee" stroke-width="6" stroke-linecap="round"/>
+ <path d="M20 145H-7M250 145H277M135 10V-17M135 280V307" stroke="#67e8f9" stroke-opacity=".5" stroke-width="2"/>
+ <circle cx="20" cy="145" r="4" fill="#67e8f9"/><circle cx="250" cy="145" r="4" fill="#c084fc"/>
+ <text x="135" y="335" text-anchor="middle" fill="#c4b5fd" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="4">THINK  •  PROTECT  •  CREATE</text>
+</g>
+<rect x="1.5" y="1.5" width="1277" height="427" rx="27" fill="none" stroke="url(#neon)" stroke-opacity=".72" stroke-width="2"/>
+</svg>
