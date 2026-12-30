@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="Jeremy Tee, Computer and Network Security student">
+<style>
+.l{opacity:0;animation:show 9s infinite}
+.c{animation:type 3s steps(30) infinite}
+.l2{animation-delay:3s}.l3{animation-delay:6s}
+@keyframes show{0%,33%{opacity:1}33.1%,100%{opacity:0}}
+@keyframes type{0%{transform:translateX(0)}70%,100%{transform:translateX(900px)}}
+@media (prefers-reduced-motion:reduce){.l,.c{animation:none}.c{display:none}.l1{opacity:1}}
+</style>
+<rect width="1200" height="260" rx="16" fill="#15151b"/>
+<g font-family="Consolas,monospace" fill="#fff">
+<text x="60" y="110" font-size="68" font-weight="700">Jeremy Tee</text>
+<g class="l l1"><text x="60" y="180" font-size="32" fill="#ff6b7d">Computer and Network Security</text></g>
+<g class="l l2"><text x="60" y="180" font-size="32" fill="#ff6b7d">Learning C++ step by step</text></g>
+<g class="l l3"><text x="60" y="180" font-size="32" fill="#ff6b7d">Zenless Zone Zero fan</text></g>
+<rect class="c" x="60" y="145" width="780" height="50" fill="#15151b"/>
+</g><path d="M980 0h70L920 260h-70zM1090 0h36L996 260h-36z" fill="#d7263d"/>
+</svg>
