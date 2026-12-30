@@ -1,56 +1,100 @@
-<p align="center"><img src="assets/typing.svg" width="100%" alt="Jeremy Tee, Computer and Network Security student"/></p>
+<div align="center">
 
-<p align="center"><a href="#about-me">About</a> | <a href="#technical-skills">Skills</a> | <a href="#research-interests">Interests</a> | <a href="#featured-projects">Projects</a> | <a href="#github-statistics">Stats</a> | <a href="#achievements">Achievements</a> | <a href="#contact">Contact</a></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0f,100:c1121f&height=220&section=header&text=Jeremy%20Tee&fontSize=60&fontColor=ffffff&desc=Lurking%20in%20the%20network%20depths&descAlignY=62" width="100%" alt="Jeremy Tee header"/>
 
-## About me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E63946&center=true&vCenter=true&width=600&lines=CS+student+%40+UTM;Computer+%26+Network+Security;Building+my+C%2B%2B+foundations;Low+energy+mode.+Still+committing." alt="Typing headline"/>
 
-I'm a Computer Science student at **Universiti Teknologi Malaysia (UTM)**, specialising in **Computer and Network Security**. I'm building my C++ foundations and learning how computer systems communicate.
+<br/>
 
-**Career goal:** `[add your goal, e.g. the role or internship you want]`
+<img src="https://komarev.com/ghpvc/?username=JeremyTee07&color=c1121f&style=for-the-badge&label=SHARK+SIGHTINGS" alt="Profile views"/>
 
-## Technical skills
+</div>
 
-![C++](https://img.shields.io/badge/C%2B%2B-basic-d7263d?style=for-the-badge&logo=cplusplus&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-using-15151b?style=for-the-badge&logo=github&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-using-3a3a46?style=for-the-badge&logo=markdown&logoColor=white)
+## 🦈 `whoami`
 
-## Research interests
+```console
+jeremy@deep-sea:~$ cat profile.txt
+Name     : Jeremy Tee
+Study    : Computer Science (Computer and Network Security)
+Campus   : Universiti Teknologi Malaysia (UTM)
+Location : Malaysia
+Status   : Learning, one packet at a time
+```
 
-- Cybersecurity and network security
-- Secure software
-- Computer systems
+## 📡 Packet Capture: My Profile
 
-## Featured projects
+| No. | Protocol | Info |
+|:---:|:---:|:---|
+| 1 | `SYN` | Hi, I'm Jeremy. Want to connect? |
+| 2 | `SYN-ACK` | You opened my profile. |
+| 3 | `ACK` | Connection established. Scroll on. |
 
-| Project | What it covers | Status |
-|:--|:--|:--|
-| C++ Playground | Conditions, loops, functions and problem solving | Planned |
-| Network Notes | Networking concepts with diagrams | Planned |
-| Security Learning Log | Security concepts and safe practice | Planned |
+## 🧰 Loadout
 
-## GitHub statistics
+<div align="center">
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JeremyTee07&show_icons=true&bg_color=15151b&title_color=ff6b7d&text_color=ffffff&icon_color=d7263d&hide_border=true" alt="GitHub statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeremyTee07&layout=compact&bg_color=15151b&title_color=ff6b7d&text_color=ffffff&hide_border=true" alt="Most used languages"/>
-</p>
+<img src="https://skillicons.dev/icons?i=cpp,git,github,vscode&theme=dark" alt="C++, Git, GitHub, VS Code"/>
 
-## Achievements
+</div>
 
-- `[add a real achievement, certificate or competition]`
+## 🌊 Dive Depth (Roadmap)
 
-## Ellen Joe corner
+<img src="./roadmap.svg" width="100%" alt="Roadmap: C++ basics (current), data structures, networking, Linux, network security"/>
 
-<table><tr>
-  <td align="center"><img src="assets/ellen-joe.png" width="220" alt="Ellen Joe"/></td>
-  <td align="center"><img src="assets/weapon.png" width="220" alt="Ellen Joe's weapon"/></td>
-  <td align="center"><img src="assets/bangboo.png" width="220" alt="Bangboo"/></td>
-</tr></table>
+## 🔬 Research Interests
 
-<sub>Fan profile, not affiliated with HoYoverse. Game characters and art belong to their owners.</sub>
+- Network security
+- `[Add a topic, e.g. intrusion detection or cryptography]`
 
-## Contact
+## 🗂️ Featured Projects
 
-- Email: `[your email]`
-- LinkedIn: `[your LinkedIn link]`
-- GitHub: [JeremyTee07](https://github.com/JeremyTee07)
+<details>
+<summary><b>📁 Project 01: [PC Asemble]</b></summary>
+<br/>
+
+**What it does:** `[One sentence]`<br/>
+**Built with:** `[Languages / tools]`<br/>
+**What I learned:** `[One sentence]`<br/>
+**Repo:** `[Link]`
+
+</details>
+
+<details>
+<summary><b>📁 Project 02: [Project name]</b></summary>
+<br/>
+
+**What it does:** `[One sentence]`<br/>
+**Built with:** `[Languages / tools]`<br/>
+**What I learned:** `[One sentence]`<br/>
+**Repo:** `[Link]`
+
+</details>
+
+## 🏆 Achievements
+
+- Not Yet
+
+## 📊 Sonar Readings
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JeremyTee07&theme=radical" width="100%" alt="Contribution overview"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JeremyTee07&theme=radical" width="49%" alt="Languages by repository"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JeremyTee07&theme=radical" width="49%" alt="GitHub stats"/>
+
+<img src="https://streak-stats.demolab.com?user=JeremyTee07&theme=radical&hide_border=true" alt="Commit streak"/>
+
+</div>
+
+## 📬 Open a Connection
+
+<div align="center">
+
+<a href="https://github.com/JeremyTee07"><img src="https://img.shields.io/badge/GitHub-JeremyTee07-0d0d0f?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<img src="https://img.shields.io/badge/Email-your__email-c1121f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/LinkedIn-your__name-c1121f?style=for-the-badge" alt="LinkedIn"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c1121f,100:0d0d0f&height=120&section=footer" width="100%" alt="Footer"/>
+
+</div>
