@@ -44,7 +44,7 @@ Status   : Learning, one packet at a time
 ## 🔬 Research Interests
 
 - Network security
-- `[Add a topic, e.g. intrusion detection or cryptography]`
+- Web Programming
 
 ## 🗂️ Featured Projects
 
@@ -56,11 +56,12 @@ Status   : Learning, one packet at a time
 **Built with:** `[Languages / tools]`<br/>
 **What I learned:** `[One sentence]`<br/>
 **Repo:** `[Link]`
+<img src="./tis pc assemble.jpg" width="50%" alt="Roadmap: C++ basics (current), data structures, networking, Linux, network security"/>
 
 </details>
 
 <details>
-<summary><b>📁 Project 02: [Project name]</b></summary>
+<summary><b>📁 Project 02: [In progressing]</b></summary>
 <br/>
 
 **What it does:** `[One sentence]`<br/>
