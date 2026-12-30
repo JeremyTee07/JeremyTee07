@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="34" viewBox="0 0 1200 34" role="img" aria-label="Neon blue and violet section divider">
+<defs><linearGradient id="l" x1="0" x2="1"><stop stop-color="#22d3ee" stop-opacity="0"/><stop offset=".25" stop-color="#22d3ee"/><stop offset=".72" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/></linearGradient><filter id="f"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<path d="M0 17H1200" stroke="url(#l)" stroke-width="7" opacity=".35" filter="url(#f)"/><path d="M0 17H1200" stroke="url(#l)" stroke-width="1.5"/><path d="M580 17L594 5H606L620 17 606 29H594Z" fill="#0e1b35" stroke="#67e8f9" stroke-width="1.5"/><circle cx="600" cy="17" r="3" fill="#c4b5fd"/></svg>
